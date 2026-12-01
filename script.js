@@ -1050,3 +1050,8 @@ function showToast(message) {
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 3200);
 }
+
+// La confirmación está cerrada; el botón solo informa al invitado.
+document.getElementById('rsvpClosedNotice')?.addEventListener('click', () => {
+  showToast('El periodo para confirmar asistencia ha terminado. Consulte al organizador del evento.');
+});
