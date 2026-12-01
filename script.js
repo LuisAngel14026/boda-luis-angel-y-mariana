@@ -513,6 +513,7 @@ if (giftsSection) {
 }
 
 /* ---------------- RSVP CONECTADO A GOOGLE SHEETS ---------------- */
+if (false) {
 const RSVP_API_URL = 'https://script.google.com/macros/s/AKfycbwRoGjbY3YW6JxNB2k9CmnTFuN8a6JpJO4Je7axU47HwBOeGdTyxgJaHrCThzap_6pU/exec';
 const params = new URLSearchParams(location.search);
 const rsvpToken = params.get('r');
@@ -1037,6 +1038,8 @@ document.getElementById('rsvpEdit').addEventListener('click', () => {
   buildGuestList(getServerAnswers());
   setScreen('start');
 });
+
+}
 
 /* ---------------- TOAST ---------------- */
 const toast = document.getElementById('toast');
